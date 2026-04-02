@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f5f6fa;
+  --surface: #ffffff;
+  --surface-2: #f0f2f8;
+  --border: #e2e5ef;
+  --border-light: #eceef6;
+  --text-primary: #0f1c3f;
+  --text-secondary: #5b6a8a;
+  --text-muted: #9ba8c4;
+  --accent-blue: #2563eb;
+  --accent-blue-light: #eff4ff;
+  --accent-amber: #d97706;
+  --accent-amber-light: #fffbeb;
+  --accent-green: #059669;
+  --accent-green-light: #ecfdf5;
+  --accent-red: #dc2626;
+  --accent-red-light: #fef2f2;
+  --shadow-sm: 0 1px 3px rgba(15,28,63,0.06), 0 1px 2px rgba(15,28,63,0.04);
+  --shadow-md: 0 4px 16px rgba(15,28,63,0.08), 0 2px 6px rgba(15,28,63,0.05);
+  --shadow-lg: 0 12px 40px rgba(15,28,63,0.12), 0 4px 12px rgba(15,28,63,0.06);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: 'Outfit', sans-serif; }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 0.35s ease forwards; }
+
+.table-row-hover:hover { background: var(--accent-blue-light); }
